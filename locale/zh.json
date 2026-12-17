@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token 消耗统计",
+    "description": "实时累计本次会话每次模型调用消耗的 token，并按 DeepSeek 官方价格换算成费用。点击顶栏徽标可查看输入、缓存命中、缓存写入、输出在空闲与高峰时段的拆分，也可切换价格档或清零累计。",
+    "detail": "docs/DETAIL.md"
+  }
+}

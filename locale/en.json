@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token spend meter",
+    "description": "A live running total of tokens every model call in this session consumes, converted to money at DeepSeek list prices. Click the header badge to see the split by input, cache hit, cache write, and output for off-peak and peak windows, and to switch price plans or reset the counter.",
+    "detail": "docs/DETAIL.md"
+  }
+}
